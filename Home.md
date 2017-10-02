@@ -44,7 +44,7 @@
     1. Make another `git commit --amend` to change the description only
  * `commit --fixup` This is useful when there are some things you want to fix some commits that happened down the line in your branch. You will need to use `git rebase -i --autosquash` (from track 5) to complete this. For now try this.:
     1. Make a commit with a typo write down its commit id
-    1. Make 2 more changes and commit them commits
+    1. Make 2 more changes and commit them
     1. Fix the typo, add the file and run `git commit --fixup=<commit_id_to_fix>`
     1. Check how the log looks
     1. Remember this for track 5
